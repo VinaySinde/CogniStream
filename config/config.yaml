@@ -1,0 +1,42 @@
+
+project:
+  name: CogniStream
+  version: 1.0.0
+  description: Developer Flow-State and Cognitive Load Analytics
+
+data_sources:
+  github:
+    enabled: true
+    source_name: github
+
+  slack:
+    enabled: true
+    source_name: slack
+
+  jira:
+    enabled: true
+    source_name: jira
+
+  vscode:
+    enabled: true
+    source_name: vscode
+
+processing:
+  minimum_flow_minutes: 90
+  session_gap_minutes: 15
+  context_switch_window_minutes: 30
+
+database:
+  host: localhost
+  port: 8123
+  database: cognistream
+
+analytics:
+  calculate_flow_score: true
+  calculate_context_switching: true
+  calculate_interruption_impact: true
+  calculate_team_metrics: true
+
+logging:
+  level: INFO
+  file: logs/cognistream.log
