@@ -1,0 +1,2 @@
+
+"""CogniStream data ingestion package."""
