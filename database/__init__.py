@@ -1,2 +1,4 @@
 
-"""CogniStream data engineering package."""
+"""CogniStream database package."""
+
+
