@@ -1,0 +1,13 @@
+developer_id,developer_name,team_id,team_name,role,experience_years,work_location,employment_type,timezone,is_active
+DEV001,Aarav,TEAM_ALPHA,Team Alpha,Backend Engineer,2,Hyderabad,Full-time,Asia/Kolkata,True
+DEV002,Priya,TEAM_ALPHA,Team Alpha,Frontend Engineer,5,Bengaluru,Full-time,Asia/Kolkata,True
+DEV003,Rahul,TEAM_ALPHA,Team Alpha,Data Engineer,4,Bengaluru,Full-time,Asia/Kolkata,True
+DEV004,Ananya,TEAM_BETA,Team Beta,Backend Engineer,2,Hyderabad,Full-time,Asia/Kolkata,True
+DEV005,Kiran,TEAM_BETA,Team Beta,DevOps Engineer,7,Hyderabad,Full-time,Asia/Kolkata,True
+DEV006,Sneha,TEAM_BETA,Team Beta,Frontend Engineer,1,Hyderabad,Full-time,Asia/Kolkata,True
+DEV007,Arjun,TEAM_GAMMA,Team Gamma,ML Engineer,4,Bengaluru,Full-time,Asia/Kolkata,True
+DEV008,Meera,TEAM_GAMMA,Team Gamma,Data Analyst,1,Bengaluru,Full-time,Asia/Kolkata,True
+DEV009,Vikram,TEAM_GAMMA,Team Gamma,QA Engineer,7,Bengaluru,Full-time,Asia/Kolkata,True
+DEV010,Ishita,TEAM_DELTA,Team Delta,Full Stack Engineer,8,Pune,Full-time,Asia/Kolkata,True
+DEV011,Rohan,TEAM_DELTA,Team Delta,Backend Engineer,1,Bengaluru,Full-time,Asia/Kolkata,True
+DEV012,Diya,TEAM_DELTA,Team Delta,DevOps Engineer,7,Pune,Full-time,Asia/Kolkata,True
